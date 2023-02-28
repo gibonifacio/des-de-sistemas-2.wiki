@@ -21,12 +21,12 @@ O sistema deve haver uma área de cadastro para que os usuários possam fazer av
 
 # Modelo de caso de uso:
 
-1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
+_1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);_
 
 ![Captura de tela_20230227_225603](https://user-images.githubusercontent.com/111436426/221733063-514b3674-182b-44ed-a885-7bf9393d4c07.png)
 
 
-2. Descrever os casos de uso de forma resumida;
+_2. Descrever os casos de uso de forma resumida;_
 
 **Cadastrar Restaurante:** Na tela inicial do aplicativo, o usuário irá selecionar uma opção de menu, ao clicar ele terá acesso a algumas funções, uma delas será de registrar o restaurante, quando selecionada irá ter uma série de etapas, onde o proprietário do restaurante deverá, preencher uma ficha de informações pessoais, uma outra de informações sobre o restaurante, podendo adicionar fotos do local e o cardápio, e por fim o dono terá que esperar a aprovação da publicação do restaurante.
 
@@ -45,7 +45,7 @@ O sistema deve haver uma área de cadastro para que os usuários possam fazer av
 **Responder dúvidas:** O perfil do restaurante será notificado de que há dúvidas a serem respondidas, então o proprietário será direcionado para aba de dúvidas em que ele poderá responder o que foi perguntado.
 
 
-3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+_3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;_
 
 ![Captura de tela_20230227_224759](https://user-images.githubusercontent.com/111436426/221733107-c8b518a2-550d-44ac-957d-c1566e2e0a41.png)
 ![Captura de tela_20230227_224830](https://user-images.githubusercontent.com/111436426/221733111-0eac0843-db6d-458d-b25d-254e0a322a2f.png)
@@ -53,6 +53,6 @@ O sistema deve haver uma área de cadastro para que os usuários possam fazer av
 ![Captura de tela_20230227_224854](https://user-images.githubusercontent.com/111436426/221733139-fd124991-89a0-4c9f-a002-6f848dcd9803.png)
 
 
-4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
+_4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. _
 
 ![Captura de tela_20230227_225629](https://user-images.githubusercontent.com/111436426/221733174-4d785ffa-fea4-439b-93b2-02389c2ccb8b.png)
