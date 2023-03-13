@@ -15,3 +15,5 @@
 
 
 ![Capturarnovo (1)](https://user-images.githubusercontent.com/111436426/224743519-0310ad41-47ef-47dc-9cb6-82e141147de5.PNG)
+
+Os principais elementos são: o mapa em que o usuário pode localizar os restaurantes, alguns restaurantes recomendados perto da sua localização, descrição do restaurante com as suas avaliações e fotos e uma aba para tirar dúvidas.
