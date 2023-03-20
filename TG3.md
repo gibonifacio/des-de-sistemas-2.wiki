@@ -1,6 +1,6 @@
 # Especificação de requisitos:
 
-## REQUISITOS FUNCIONAIS
+## Requisitos funcionais
 
 Nosso sistema consiste em avaliar e visualizar avaliações feitas pelos usuários. Ele funciona da seguinte forma:
 ![image](https://user-images.githubusercontent.com/111436426/226483930-6387c336-0747-4a53-98a4-d8050d2806a5.png)
@@ -9,7 +9,7 @@ Nosso sistema consiste em avaliar e visualizar avaliações feitas pelos usuári
 
 
 
-## REQUISITOS NÃO FUNCIONAIS
+## Requisitos não funcionais
 
 ![image](https://user-images.githubusercontent.com/111436426/226484036-90c25777-da5d-4168-bbc8-2d9b49f3a933.png)
 
@@ -20,12 +20,15 @@ Nosso sistema consiste em avaliar e visualizar avaliações feitas pelos usuári
 ## Especificação Suplementar
 
 ### Segurança
+
 •	Toda utilização requer autenticação do usuário com login e senha.
+
 •	Os usuários devem realizar uma confirmação de acesso ao sistema em novos dispositivos via e-mail.
 
 ### Usabilidade
 
 **Fatores Humanos**
+
 O sistema deve sinalizar Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento das avaliações, para que as avaliações sempre estejam atualizadas, a veracidade das avaliações se mantenham intactas e o usuário tenha uma melhor experiência. 
 Para usuários com deficiência visual,  será implementada uma acessibilidade para que seja possível a utilização do aplicativo. 
 Cores associadas com formas comuns de daltonismo devem ser evitadas.
@@ -33,6 +36,7 @@ Cores associadas com formas comuns de daltonismo devem ser evitadas.
 ### Confiabilidade
 
 **Facilidade de recuperação**
+
 Se o usuário esquecer informações sobre login, o usuário pode solicitar uma alteração de senha que será enviada pelo e-mail.
 
 ### Desempenho
