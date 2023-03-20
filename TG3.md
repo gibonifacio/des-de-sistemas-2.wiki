@@ -2,7 +2,7 @@
 
 ## Requisitos funcionais
 
-Nosso sistema consiste em avaliar e visualizar avaliações feitas pelos usuários. Ele funciona da seguinte forma:
+
 ![image](https://user-images.githubusercontent.com/111436426/226483930-6387c336-0747-4a53-98a4-d8050d2806a5.png)
  
 
