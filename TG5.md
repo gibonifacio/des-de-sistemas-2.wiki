@@ -17,7 +17,7 @@ _GerenciadorRestaurante:_ _Armazena dados do restaurante_
 
 **GerenciadorUsuário:**
 
-_ConsoleUsuário:_ _ter acesso a interface própria do usuário que gera comandos para criação usuários e navegação no site._
+_ConsoleUsuário:_ _ter acesso a interface própria do usuário que gera comandos para criação de usuários e navegação no site._
 
 
 **GerenciadorAvaliação:**
