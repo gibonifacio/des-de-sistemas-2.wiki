@@ -8,24 +8,24 @@
 
 **SGBD:**
 
-_**GerenciadorUsuário:**_ _Armazena dados do usuário_
+_GerenciadorUsuário:_ _Armazena dados do usuário_
 
-_**GerenciadorAvaliação:**_ _Armazena dados da avalição do restaurante feita pelo usuário_
+_GerenciadorAvaliação:_ _Armazena dados da avalição do restaurante feita pelo usuário_
 
-_**GerenciadorRestaurante:**_ _Armazena dados do restaurante_
+_GerenciadorRestaurante:_ _Armazena dados do restaurante_
 
 
 **GerenciadorUsuário:**
 
-_**ConsoleUsuário:**_ _ter acesso a interface própria do usuário que gera comandos para criação usuários e navegação no site._
+_ConsoleUsuário:_ _ter acesso a interface própria do usuário que gera comandos para criação usuários e navegação no site._
 
 
 **GerenciadorAvaliação:**
 
-_**ConsoleAvaliação:**_ _ter acesso a interface da avaliação que gera comandos para criar novas avaliações e visualizar avaliações já criadas._
+_ConsoleAvaliação:_ _ter acesso a interface da avaliação que gera comandos para criar novas avaliações e visualizar avaliações já criadas._
 
 
 **GerenciadorRestaurante:**
 
-_**ConsoleRestaurante:**_ _ter acesso a interface própria do restaurante que gera comandos para cadastrar os restaurantes e navegação no site._
+_ConsoleRestaurante:_ _ter acesso a interface própria do restaurante que gera comandos para cadastrar os restaurantes e navegação no site._
 
